@@ -44,7 +44,13 @@ FPGA-based quadcopter flight controller implemented in Verilog HDL for Xilinx Vi
 │   ├── tb_sensor_chain.v
 │   ├── tb_sensor_fusion.v
 │   ├── tb_sensor_interface.v
-│   └── tb_sensor_simulator.v
+│   ├── tb_sensor_simulator.v
+│   ├── tb_servo_controller.v
+│   ├── tb_spi_master.v
+│   ├── tb_uart_loopback.v
+│   ├── tb_uart_register_interface.v
+│   ├── tb_uart_tx.v
+│   └── tb_watchdog_timer.v
 ├── .gitignore
 └── README.md
 ```
