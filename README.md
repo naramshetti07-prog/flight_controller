@@ -29,6 +29,22 @@ FPGA-based quadcopter flight controller implemented in Verilog HDL for Xilinx Vi
 │   └── i2c_master.v                 # Open-drain I2C master
 ├── constraints/
 │   └── flight_controller_timing.xdc # 50 MHz (20 ns) system clock constraint
+├── sim/
+│   ├── tb_flight_controller_top.v   # Top-level integration testbench
+│   ├── tb_altitude_controller.v
+│   ├── tb_attitude_controller.v
+│   ├── tb_failsafe_controller.v
+│   ├── tb_i2c_master.v
+│   ├── tb_motor_pwm.v
+│   ├── tb_navigation_fsm.v
+│   ├── tb_obstacle_detector.v
+│   ├── tb_pid_controller.v
+│   ├── tb_quad_mixer.v
+│   ├── tb_register_bank.v
+│   ├── tb_sensor_chain.v
+│   ├── tb_sensor_fusion.v
+│   ├── tb_sensor_interface.v
+│   └── tb_sensor_simulator.v
 ├── .gitignore
 └── README.md
 ```
